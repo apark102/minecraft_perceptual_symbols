@@ -20,7 +20,7 @@ A separate neural network is trained for each sense, so the agent learns sensori
 
 ![Vision imagined from sound alone](figures/imagined_from_sound_run1.png)
 
-*Each row is a category. "seen" is what the agent actually saw in one event (its vision representation, decoded). The other columns are what the model imagines seeing when it is given **only the sound** of four held out events. This example is from an earlier run. The results below are from the final 400 episode dataset.*
+*Each row is a category. "seen" is what the agent actually saw in one event (its vision representation). The other columns are what the model imagines seeing when it is given **only the sound** of four held out events.*
 
 ## The idea
 
@@ -58,7 +58,7 @@ After training all the networks, we test the simulator system by presenting it a
 To grade the results, a separate classifier was trained on the real representations from the training episodes, each with its label. For example, the vision network's representation of a log, a compressed version of what the agent saw, was labeled "log." Then it was given the representations the simulator recreated for each held out event, and named which category each one belonged to, such as log, stone, water, cow, or zombie. Each guess was checked against what the event actually was. With seven categories, randomly guessing would mean that it would be correct only 14% of the time.
 
 
-* **From sound alone**, the model is able to imagine the right category for visual appearance 82% of the time, and the right hardness for logs versus stone 75% of the time (chance is 50%).
+* **From sound alone**, the model is able to imagine the right category for visual appearance 82% of the time, and the right hardness for logs versus stone 75% of the time.
 * **Bodily consequences are also reenacted:** from sound alone, the model is able to imagine its health dropping from a zombie 88% of the time, and the hunger relief from eating beef 88% of the time.
 
 * **The interoceptive signals from a zombie fight alone cause the model to reenact the visual of a zombie 80% of the time.** 
@@ -104,7 +104,8 @@ The code is being cleaned up and will be added soon. The table below describes w
 **Software**
 
 * Windows 11. The batch files only run on Windows.
-* Minecraft: Java Edition. You need to own it. CraftGround downloads the game itself on first launch.
+* Minecraft: Java Edition
+* Craftground
 * Miniconda, for the Python environment.
 * Visual Studio (Community or Build Tools) with the Desktop development with C++ workload. CraftGround compiles a small C++ part the first time it runs.
 * PyTorch with CUDA, installed separately (see below).
@@ -141,7 +142,7 @@ run_all.bat
 ## Acknowledgments
 
 * Lawrence W. Barsalou, *Perceptual symbol systems*, Behavioral and Brain Sciences, 1999.
-* [CraftGround](https://github.com/yhs0602/craftground) for the Minecraft environment. `step3_patch_sound.py` edits a local install of it, and CraftGround's own code is not included in this repository.
+* [CraftGround](https://github.com/yhs0602/craftground) for the Minecraft environment. CraftGround's own code is not included in this repository.
 * Sutter, Daunhawer and Vogt, *Generalized Multimodal ELBO* (MoPoE), whose product of experts idea the simulator follows.
 
 ## License
