@@ -59,16 +59,15 @@ To grade the results, a separate classifier was trained on the real representati
 
 
 * **From sound alone**, the model is able to imagine the right category for visual appearance 82% of the time, and the right hardness for logs versus stone 75% of the time.
-* **Bodily consequences are also reenacted:** from sound alone, the model is able to imagine its health dropping from a zombie 88% of the time, and the hunger relief from eating beef 88% of the time.
+* **Bodily consequences are also reenacted**. from sound alone, the model is able to imagine its health dropping from a zombie 88% of the time, and the hunger relief from eating beef 88% of the time.
 
 * **The interoceptive signals from a zombie fight alone cause the model to reenact the visual of a zombie 80% of the time.** 
 
-
 * **Simulations are general, not specific**. Across all the senses, the model reproduces an amalgamation of all events it experienced in a category, rather than the specific event. For example, an imagined zombie fight looks like zombie fights in general, not the one that actually happened.
 
-* **The agent creates categories based on action and bodily consequence, rather than material.** Every event was projected as a point in state space, to see how the agent organizes its experiences. Interestingly, it clustered events around categories like "things you hit", "things you fight", "water you swim in", and "eating" first. Log and stone stay mixed, even at 12 clusters.
+* **The agent creates categories based on action and bodily consequence, rather than material**. Every event was projected as a point in state space, to see how the agent organizes its experiences. Interestingly, it clustered events around categories like "things you hit", "things you fight", "water you swim in", and "eating" first. Log and stone stay mixed, even at 12 clusters.
 
-* **An unsupervised "harm" cluster** groups zombie attacks with drowning through their shared loss of health. This cluster could possibly be a seed of the abstract concept of "harm" grounded in interoception.
+* **An unsupervised "harm" cluster groups zombie attacks with drowning through their shared loss of health**. This cluster could possibly be a seed of the abstract concept of "harm" grounded in interoception.
 
 
 ![The convergence zone](figures/convergence_zone_map.png)
