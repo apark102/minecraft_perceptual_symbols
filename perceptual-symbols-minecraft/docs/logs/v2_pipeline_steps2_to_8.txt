@@ -1,0 +1,420 @@
+Pipeline after collection started Sun 11/08/2026  1:23:00.36 
+ 
+===== 2/9 dataset summary ===== 
+Episodes: 400
+Total ticks: 901328   Outcomes: {'completed': 400}
+Deaths: 355   Episodes with a dive: 394
+Food went up from eating, by item in hand: {'item.minecraft.beef': 252, 'item.minecraft.rotten_flesh': 33, 'item.minecraft.potato': 2, 'item.minecraft.carrot': 1}
+
+Visits by target and mode:
+  andesite    {'attack': 264, 'use': 50, 'look': 54}
+  birch_log   {'attack': 280, 'use': 46, 'look': 38}
+  cow         {'attack': 292, 'use': 54, 'look': 52}
+  granite     {'attack': 251, 'use': 55, 'look': 53}
+  oak_log     {'attack': 261, 'use': 45, 'look': 57}
+  spruce_log  {'attack': 251, 'use': 67, 'look': 49}
+  stone       {'attack': 245, 'use': 52, 'look': 68}
+  water       {'attack': 284, 'use': 53, 'look': 59}
+  zombie      {'attack': 299, 'use': 58, 'look': 43}
+
+Attack mode: how often the target broke or died, and contact ticks it took
+  andesite     32 of 264 ( 12%)  median 158 contact ticks
+  birch_log   163 of 280 ( 58%)  median 69 contact ticks
+  cow         159 of 292 ( 54%)  median 24 contact ticks
+  granite      28 of 251 ( 11%)  median 154 contact ticks
+  oak_log     165 of 261 ( 63%)  median 68 contact ticks
+  spruce_log  150 of 251 ( 60%)  median 67 contact ticks
+  stone        32 of 245 ( 13%)  median 155 contact ticks
+  water        31 of 284 ( 11%)  median 152 contact ticks
+  zombie       41 of 299 ( 14%)  median 28 contact ticks
+ 
+===== 3/9 rendering audio (about 30 minutes) ===== 
+episode_0201: 192 sounds rendered over 1875 ticks (94 s)
+episode_0202: 289 sounds rendered over 2587 ticks (129 s)
+episode_0203: 283 sounds rendered over 2257 ticks (113 s)
+episode_0204: 384 sounds rendered over 2497 ticks (125 s)
+episode_0205: 267 sounds rendered over 2112 ticks (106 s)
+episode_0206: 249 sounds rendered over 2081 ticks (104 s)
+episode_0207: 386 sounds rendered over 2326 ticks (116 s)
+episode_0208: 339 sounds rendered over 2437 ticks (122 s)
+episode_0209: 329 sounds rendered over 2456 ticks (123 s)
+episode_0210: 328 sounds rendered over 2438 ticks (122 s)
+episode_0211: 349 sounds rendered over 2381 ticks (119 s)
+episode_0212: 221 sounds rendered over 2089 ticks (104 s)
+episode_0213: 281 sounds rendered over 2317 ticks (116 s)
+episode_0214: 255 sounds rendered over 2154 ticks (108 s)
+episode_0215: 277 sounds rendered over 2149 ticks (107 s)
+episode_0216: 274 sounds rendered over 2202 ticks (110 s)
+episode_0217: 277 sounds rendered over 2837 ticks (142 s)
+episode_0218: 269 sounds rendered over 2265 ticks (113 s)
+episode_0219: 242 sounds rendered over 2161 ticks (108 s)
+episode_0220: 309 sounds rendered over 2480 ticks (124 s)
+episode_0221: 289 sounds rendered over 2335 ticks (117 s)
+episode_0222: 232 sounds rendered over 1905 ticks (95 s)
+episode_0223: 186 sounds rendered over 2457 ticks (123 s)
+episode_0224: 157 sounds rendered over 2042 ticks (102 s)
+episode_0225: 181 sounds rendered over 2276 ticks (114 s)
+episode_0226: 238 sounds rendered over 1691 ticks (85 s)
+episode_0227: 272 sounds rendered over 2254 ticks (113 s)
+episode_0228: 324 sounds rendered over 2686 ticks (134 s)
+episode_0229: 302 sounds rendered over 2158 ticks (108 s)
+episode_0230: 284 sounds rendered over 2133 ticks (107 s)
+episode_0231: 168 sounds rendered over 2552 ticks (128 s)
+episode_0232: 245 sounds rendered over 2296 ticks (115 s)
+episode_0233: 317 sounds rendered over 2752 ticks (138 s)
+episode_0234: 195 sounds rendered over 2401 ticks (120 s)
+episode_0235: 294 sounds rendered over 2605 ticks (130 s)
+episode_0236: 272 sounds rendered over 2471 ticks (124 s)
+episode_0237: 327 sounds rendered over 2360 ticks (118 s)
+episode_0238: 312 sounds rendered over 2278 ticks (114 s)
+episode_0239: 193 sounds rendered over 1636 ticks (82 s)
+episode_0240: 287 sounds rendered over 2079 ticks (104 s)
+episode_0241: 368 sounds rendered over 2382 ticks (119 s)
+episode_0242: 291 sounds rendered over 2263 ticks (113 s)
+episode_0243: 336 sounds rendered over 2079 ticks (104 s)
+episode_0244: 322 sounds rendered over 2185 ticks (109 s)
+episode_0245: 174 sounds rendered over 2136 ticks (107 s)
+episode_0246: 342 sounds rendered over 2460 ticks (123 s)
+episode_0247: 302 sounds rendered over 2452 ticks (123 s)
+episode_0248: 228 sounds rendered over 2243 ticks (112 s)
+episode_0249: 267 sounds rendered over 1868 ticks (93 s)
+episode_0250: 284 sounds rendered over 2568 ticks (128 s)
+episode_0251: 245 sounds rendered over 2893 ticks (145 s)
+episode_0252: 251 sounds rendered over 2559 ticks (128 s)
+episode_0253: 239 sounds rendered over 2267 ticks (113 s)
+episode_0254: 196 sounds rendered over 2511 ticks (126 s)
+episode_0255: 256 sounds rendered over 1729 ticks (86 s)
+episode_0256: 211 sounds rendered over 2236 ticks (112 s)
+episode_0257: 292 sounds rendered over 2167 ticks (108 s)
+episode_0258: 333 sounds rendered over 2597 ticks (130 s)
+episode_0259: 185 sounds rendered over 1783 ticks (89 s)
+episode_0260: 218 sounds rendered over 2329 ticks (116 s)
+episode_0261: 261 sounds rendered over 1785 ticks (89 s)
+episode_0262: 219 sounds rendered over 2389 ticks (119 s)
+episode_0263: 326 sounds rendered over 2258 ticks (113 s)
+episode_0264: 308 sounds rendered over 2518 ticks (126 s)
+episode_0265: 244 sounds rendered over 2239 ticks (112 s)
+episode_0266: 312 sounds rendered over 2193 ticks (110 s)
+episode_0267: 266 sounds rendered over 2160 ticks (108 s)
+episode_0268: 184 sounds rendered over 2060 ticks (103 s)
+episode_0269: 259 sounds rendered over 2088 ticks (104 s)
+episode_0270: 334 sounds rendered over 2069 ticks (103 s)
+episode_0271: 288 sounds rendered over 2424 ticks (121 s)
+episode_0272: 220 sounds rendered over 2069 ticks (103 s)
+episode_0273: 182 sounds rendered over 2050 ticks (102 s)
+episode_0274: 301 sounds rendered over 2260 ticks (113 s)
+episode_0275: 316 sounds rendered over 2274 ticks (114 s)
+episode_0276: 240 sounds rendered over 2214 ticks (111 s)
+episode_0277: 278 sounds rendered over 2568 ticks (128 s)
+episode_0278: 203 sounds rendered over 2171 ticks (109 s)
+episode_0279: 284 sounds rendered over 2589 ticks (129 s)
+episode_0280: 298 sounds rendered over 2324 ticks (116 s)
+episode_0281: 184 sounds rendered over 2159 ticks (108 s)
+episode_0282: 266 sounds rendered over 2302 ticks (115 s)
+episode_0283: 256 sounds rendered over 1917 ticks (96 s)
+episode_0284: 222 sounds rendered over 2208 ticks (110 s)
+episode_0285: 180 sounds rendered over 2130 ticks (106 s)
+episode_0286: 194 sounds rendered over 2033 ticks (102 s)
+episode_0287: 225 sounds rendered over 2492 ticks (125 s)
+episode_0288: 339 sounds rendered over 2491 ticks (125 s)
+episode_0289: 205 sounds rendered over 1813 ticks (91 s)
+episode_0290: 386 sounds rendered over 2718 ticks (136 s)
+episode_0291: 238 sounds rendered over 2301 ticks (115 s)
+episode_0292: 227 sounds rendered over 1918 ticks (96 s)
+episode_0293: 324 sounds rendered over 2295 ticks (115 s)
+episode_0294: 297 sounds rendered over 2340 ticks (117 s)
+episode_0295: 166 sounds rendered over 2145 ticks (107 s)
+episode_0296: 294 sounds rendered over 2348 ticks (117 s)
+episode_0297: 243 sounds rendered over 2244 ticks (112 s)
+episode_0298: 198 sounds rendered over 2099 ticks (105 s)
+episode_0299: 220 sounds rendered over 2182 ticks (109 s)
+episode_0300: 345 sounds rendered over 2366 ticks (118 s)
+episode_0301: 170 sounds rendered over 2427 ticks (121 s)
+episode_0302: 373 sounds rendered over 2383 ticks (119 s)
+episode_0303: 270 sounds rendered over 2528 ticks (126 s)
+episode_0304: 318 sounds rendered over 2383 ticks (119 s)
+episode_0305: 238 sounds rendered over 2192 ticks (110 s)
+episode_0306: 205 sounds rendered over 2078 ticks (104 s)
+episode_0307: 240 sounds rendered over 2309 ticks (115 s)
+episode_0308: 224 sounds rendered over 2191 ticks (110 s)
+episode_0309: 240 sounds rendered over 2133 ticks (107 s)
+episode_0310: 319 sounds rendered over 2298 ticks (115 s)
+episode_0311: 304 sounds rendered over 2444 ticks (122 s)
+episode_0312: 196 sounds rendered over 2309 ticks (115 s)
+episode_0313: 213 sounds rendered over 1947 ticks (97 s)
+episode_0314: 192 sounds rendered over 2178 ticks (109 s)
+episode_0315: 385 sounds rendered over 2290 ticks (114 s)
+episode_0316: 339 sounds rendered over 2326 ticks (116 s)
+episode_0317: 173 sounds rendered over 1957 ticks (98 s)
+episode_0318: 317 sounds rendered over 2156 ticks (108 s)
+episode_0319: 236 sounds rendered over 2477 ticks (124 s)
+episode_0320: 186 sounds rendered over 1609 ticks (80 s)
+episode_0321: 199 sounds rendered over 2096 ticks (105 s)
+episode_0322: 318 sounds rendered over 1996 ticks (100 s)
+episode_0323: 255 sounds rendered over 2242 ticks (112 s)
+episode_0324: 313 sounds rendered over 2281 ticks (114 s)
+episode_0325: 265 sounds rendered over 2084 ticks (104 s)
+episode_0326: 338 sounds rendered over 2451 ticks (123 s)
+episode_0327: 245 sounds rendered over 2497 ticks (125 s)
+episode_0328: 317 sounds rendered over 2626 ticks (131 s)
+episode_0329: 154 sounds rendered over 2428 ticks (121 s)
+episode_0330: 213 sounds rendered over 2037 ticks (102 s)
+episode_0331: 217 sounds rendered over 2356 ticks (118 s)
+episode_0332: 290 sounds rendered over 2455 ticks (123 s)
+episode_0333: 314 sounds rendered over 2240 ticks (112 s)
+episode_0334: 254 sounds rendered over 2317 ticks (116 s)
+episode_0335: 260 sounds rendered over 2056 ticks (103 s)
+episode_0336: 259 sounds rendered over 2366 ticks (118 s)
+episode_0337: 263 sounds rendered over 1863 ticks (93 s)
+episode_0338: 281 sounds rendered over 2461 ticks (123 s)
+episode_0339: 255 sounds rendered over 1807 ticks (90 s)
+episode_0340: 336 sounds rendered over 2250 ticks (112 s)
+episode_0341: 325 sounds rendered over 2540 ticks (127 s)
+episode_0342: 218 sounds rendered over 2078 ticks (104 s)
+episode_0343: 169 sounds rendered over 1745 ticks (87 s)
+episode_0344: 242 sounds rendered over 2259 ticks (113 s)
+episode_0345: 212 sounds rendered over 2293 ticks (115 s)
+episode_0346: 239 sounds rendered over 2618 ticks (131 s)
+episode_0347: 335 sounds rendered over 2175 ticks (109 s)
+episode_0348: 277 sounds rendered over 1979 ticks (99 s)
+episode_0349: 242 sounds rendered over 1844 ticks (92 s)
+episode_0350: 193 sounds rendered over 2088 ticks (104 s)
+episode_0351: 233 sounds rendered over 2066 ticks (103 s)
+episode_0352: 163 sounds rendered over 2102 ticks (105 s)
+episode_0353: 275 sounds rendered over 1926 ticks (96 s)
+episode_0354: 299 sounds rendered over 2004 ticks (100 s)
+episode_0355: 249 sounds rendered over 2338 ticks (117 s)
+episode_0356: 331 sounds rendered over 2150 ticks (108 s)
+episode_0357: 179 sounds rendered over 2310 ticks (116 s)
+episode_0358: 269 sounds rendered over 2276 ticks (114 s)
+episode_0359: 229 sounds rendered over 2285 ticks (114 s)
+episode_0360: 205 sounds rendered over 2686 ticks (134 s)
+episode_0361: 172 sounds rendered over 1920 ticks (96 s)
+episode_0362: 231 sounds rendered over 2541 ticks (127 s)
+episode_0363: 294 sounds rendered over 2573 ticks (129 s)
+episode_0364: 241 sounds rendered over 2443 ticks (122 s)
+episode_0365: 214 sounds rendered over 2386 ticks (119 s)
+episode_0366: 228 sounds rendered over 2247 ticks (112 s)
+episode_0367: 246 sounds rendered over 2385 ticks (119 s)
+episode_0368: 308 sounds rendered over 2108 ticks (105 s)
+episode_0369: 251 sounds rendered over 2358 ticks (118 s)
+episode_0370: 234 sounds rendered over 2216 ticks (111 s)
+episode_0371: 270 sounds rendered over 2214 ticks (111 s)
+episode_0372: 140 sounds rendered over 2367 ticks (118 s)
+episode_0373: 241 sounds rendered over 2372 ticks (119 s)
+episode_0374: 275 sounds rendered over 1891 ticks (95 s)
+episode_0375: 274 sounds rendered over 2299 ticks (115 s)
+episode_0376: 297 sounds rendered over 2031 ticks (102 s)
+episode_0377: 277 sounds rendered over 2403 ticks (120 s)
+episode_0378: 267 sounds rendered over 2215 ticks (111 s)
+episode_0379: 258 sounds rendered over 2254 ticks (113 s)
+episode_0380: 447 sounds rendered over 2788 ticks (139 s)
+episode_0381: 291 sounds rendered over 2448 ticks (122 s)
+episode_0382: 277 sounds rendered over 2028 ticks (101 s)
+episode_0383: 410 sounds rendered over 2262 ticks (113 s)
+episode_0384: 237 sounds rendered over 2228 ticks (111 s)
+episode_0385: 190 sounds rendered over 1737 ticks (87 s)
+episode_0386: 247 sounds rendered over 2204 ticks (110 s)
+episode_0387: 297 sounds rendered over 2544 ticks (127 s)
+episode_0388: 332 sounds rendered over 2556 ticks (128 s)
+episode_0389: 314 sounds rendered over 2236 ticks (112 s)
+episode_0390: 289 sounds rendered over 2131 ticks (107 s)
+episode_0391: 260 sounds rendered over 2590 ticks (130 s)
+episode_0392: 320 sounds rendered over 2676 ticks (134 s)
+episode_0393: 238 sounds rendered over 2437 ticks (122 s)
+episode_0394: 226 sounds rendered over 1946 ticks (97 s)
+episode_0395: 330 sounds rendered over 2112 ticks (106 s)
+episode_0396: 265 sounds rendered over 2101 ticks (105 s)
+episode_0397: 385 sounds rendered over 2487 ticks (124 s)
+episode_0398: 252 sounds rendered over 2386 ticks (119 s)
+episode_0399: 259 sounds rendered over 2135 ticks (107 s)
+ 
+===== 4/9 building events ===== 
+Episodes 0 to 19: 247 events
+Episodes 20 to 39: 235 events
+Episodes 40 to 59: 238 events
+Episodes 60 to 79: 215 events
+Episodes 80 to 99: 263 events
+Episodes 100 to 119: 253 events
+Episodes 120 to 139: 232 events
+Episodes 140 to 159: 235 events
+Episodes 160 to 179: 246 events
+Episodes 180 to 199: 244 events
+Episodes 200 to 219: 253 events
+Episodes 220 to 239: 241 events
+Episodes 240 to 259: 243 events
+Episodes 260 to 279: 234 events
+Episodes 280 to 299: 227 events
+Episodes 300 to 319: 219 events
+Episodes 320 to 339: 219 events
+Episodes 340 to 359: 233 events
+Episodes 360 to 379: 233 events
+Episodes 380 to 399: 245 events
+
+Total events: 4755   by kind: {'contact': 4199, 'dive': 458, 'hurt': 98}
+Most common thing under the crosshair (grading label):
+  block.minecraft.grass_block         2107
+  block.minecraft.oak_log             485
+  block.minecraft.birch_log           482
+  block.minecraft.spruce_log          478
+  block.minecraft.granite             353
+  block.minecraft.andesite            344
+  block.minecraft.stone               342
+  block.minecraft.dirt                89
+  block.minecraft.bedrock             75
+ 
+===== 5/9 leak check ===== 
+Contact events used: 2971   per category: log 885, stone 864, water 372, cow 575, zombie 275
+
+Chance: 0.20
+Test A, policy only (first 20 ticks of presses): 0.27 +/- 0.01
+  Which categories test A tells apart (rows are true, columns guessed):
+    true \ guessed     log   stone   water     cow  zombie
+                log    0.06    0.14    0.00    0.32    0.48
+              stone    0.06    0.15    0.00    0.28    0.51
+              water    0.03    0.14    0.00    0.42    0.41
+                cow    0.04    0.09    0.00    0.46    0.41
+             zombie    0.04    0.00    0.00    0.26    0.70
+Test B, everything (includes the world's reactions):  0.74 +/- 0.02
+
+Test C, logs versus stone, policy only: 0.51 +/- 0.01   (chance 0.50)
+PASS: the controller treats logs and stone identically
+ 
+===== 6/9 training the Step 5 encoders ===== 
+Loaded 4755 events on cuda
+vision   trained in   103s   held out reconstruction error vs. predicting the average: 0.19
+sound    trained in    31s   held out reconstruction error vs. predicting the average: 0.03
+touch    trained in    34s   held out reconstruction error vs. predicting the average: 0.25
+body     trained in    23s   held out reconstruction error vs. predicting the average: 0.08
+proprio  trained in    24s   held out reconstruction error vs. predicting the average: 0.11
+
+Probe events: 4749  log 915, stone 886, water 833, cow 611, zombie 378, beef 255, eat_other 871
+Chance (balanced): 0.14
+
+vision   balanced accuracy 0.73   (correct per class: log 0.44, stone 0.84, water 0.94, cow 0.73, zombie 0.86, beef 0.77, eat_other 0.55)
+sound    balanced accuracy 0.88   (correct per class: log 0.79, stone 0.83, water 0.96, cow 0.85, zombie 0.89, beef 0.96, eat_other 0.88)
+touch    balanced accuracy 0.54   (correct per class: log 0.46, stone 0.59, water 0.44, cow 0.45, zombie 0.64, beef 0.56, eat_other 0.63)
+body     balanced accuracy 0.50   (correct per class: log 0.09, stone 0.00, water 0.91, cow 0.76, zombie 0.86, beef 0.73, eat_other 0.11)
+proprio  balanced accuracy 0.64   (correct per class: log 0.20, stone 0.58, water 0.97, cow 0.87, zombie 0.87, beef 0.39, eat_other 0.63)
+
+beef versus eating something else (same routine, chance 0.50):
+  vision   0.82
+  sound    0.97
+  touch    0.62
+  body     0.70
+  proprio  0.56
+
+log versus stone only (chance 0.50):
+  vision   0.93
+  sound    0.90
+  touch    0.66
+  body     0.48
+  proprio  0.59
+ 
+===== 7/9 training the Step 8 simulator ===== 
+alpha 0.5: shared 8 + private 8 per sense, on cuda
+Training on 3831 events, testing on 924
+  epoch 100: loss 50.528
+  epoch 200: loss 46.127
+  epoch 300: loss 44.219
+  epoch 400: loss 45.801
+  active shared dimensions: 7 of 8
+
+1. Reenactment: category of the GENERATED code, judged by a classifier
+   trained on real codes only. Balanced accuracy, chance 0.14.
+   Rows: the one sense the model was given. Columns: the sense it generated.
+               vision    sound    touch     body  proprio
+      vision   (0.74)     0.70     0.51     0.59     0.61
+       sound     0.82   (0.86)     0.61     0.68     0.78
+       touch     0.55     0.54   (0.54)     0.42     0.54
+        body     0.53     0.57     0.41   (0.52)     0.52
+     proprio     0.65     0.68     0.55     0.55   (0.65)
+         all     0.84     0.89     0.64     0.61     0.74
+   (diagonal in brackets: rebuilding the sense it was given)
+   Real codes, for comparison:  vision 0.75  sound 0.88  touch 0.55  body 0.49  proprio 0.66
+
+2. Headline checks, from SOUND alone:
+   imagined TOUCH says log or stone correctly: 0.75   (chance 0.50)
+   imagined BODY for zombie judged as zombie (health drop): 0.88
+   imagined BODY for beef   judged as beef (food rise): 0.88
+
+3. Picture:
+  saved results\step8_alpha0.5_imagined.png  (rows: log, stone, water, cow, zombie, beef, eat_other;
+   first column: a real event's vision code decoded; the rest: imagined from SOUND alone)
+ 
+===== 8/9 Step 8 report and pictures ===== 
+alpha 0.5
+
+Input sense: vision
+  saved results\step8_alpha0.5_from_vision.png
+
+  Imagined VISION from vision: rows are the true category, columns what it looks like
+                  log    stone    water      cow   zombie     beef eat_othe
+         log     0.46     0.05     0.01     0.21     0.03     0.05     0.19
+       stone     0.10     0.76     0.02     0.06     0.00     0.03     0.03
+       water     0.00     0.01     0.95     0.03     0.01     0.00     0.00
+         cow     0.08     0.02     0.03     0.82     0.03     0.01     0.03
+      zombie     0.03     0.00     0.03     0.09     0.85     0.00     0.00
+        beef     0.07     0.07     0.03     0.00     0.00     0.80     0.03
+   eat_other     0.19     0.09     0.01     0.07     0.00     0.13     0.51
+
+Input sense: sound
+  saved results\step8_alpha0.5_from_sound.png
+
+  Imagined VISION from sound: rows are the true category, columns what it looks like
+                  log    stone    water      cow   zombie     beef eat_othe
+         log     0.86     0.11     0.00     0.01     0.01     0.00     0.01
+       stone     0.04     0.93     0.01     0.01     0.00     0.00     0.01
+       water     0.01     0.00     0.93     0.05     0.01     0.00     0.00
+         cow     0.24     0.03     0.01     0.66     0.02     0.01     0.03
+      zombie     0.01     0.00     0.00     0.07     0.91     0.00     0.01
+        beef     0.03     0.00     0.00     0.00     0.03     0.82     0.12
+   eat_other     0.27     0.06     0.00     0.02     0.01     0.05     0.59
+
+Input sense: touch
+  saved results\step8_alpha0.5_from_touch.png
+
+  Imagined VISION from touch: rows are the true category, columns what it looks like
+                  log    stone    water      cow   zombie     beef eat_othe
+         log     0.46     0.41     0.02     0.10     0.00     0.00     0.01
+       stone     0.21     0.65     0.08     0.05     0.00     0.00     0.00
+       water     0.08     0.21     0.51     0.17     0.04     0.00     0.00
+         cow     0.04     0.03     0.01     0.78     0.14     0.00     0.00
+      zombie     0.04     0.00     0.00     0.57     0.39     0.00     0.00
+        beef     0.03     0.00     0.00     0.00     0.00     0.17     0.80
+   eat_other     0.00     0.00     0.00     0.01     0.00     0.08     0.92
+
+Input sense: body
+  saved results\step8_alpha0.5_from_body.png
+
+  Imagined VISION from body: rows are the true category, columns what it looks like
+                  log    stone    water      cow   zombie     beef eat_othe
+         log     0.98     0.01     0.00     0.00     0.00     0.00     0.01
+       stone     0.96     0.00     0.01     0.00     0.00     0.01     0.03
+       water     0.03     0.01     0.94     0.01     0.00     0.00     0.01
+         cow     0.94     0.02     0.01     0.00     0.00     0.00     0.03
+      zombie     0.08     0.00     0.00     0.11     0.80     0.00     0.01
+        beef     0.03     0.00     0.00     0.00     0.00     0.88     0.10
+   eat_other     0.86     0.00     0.00     0.00     0.00     0.04     0.10
+
+Input sense: proprio
+  saved results\step8_alpha0.5_from_proprio.png
+
+  Imagined VISION from proprio: rows are the true category, columns what it looks like
+                  log    stone    water      cow   zombie     beef eat_othe
+         log     0.39     0.48     0.00     0.00     0.00     0.01     0.12
+       stone     0.35     0.58     0.01     0.00     0.00     0.01     0.05
+       water     0.00     0.00     0.94     0.06     0.00     0.00     0.00
+         cow     0.06     0.03     0.01     0.86     0.01     0.00     0.03
+      zombie     0.00     0.00     0.03     0.11     0.86     0.00     0.00
+        beef     0.05     0.00     0.00     0.00     0.00     0.00     0.95
+   eat_other     0.07     0.00     0.00     0.00     0.00     0.01     0.92
+
+  Fidelity (chance 0.50): rows are the input sense, columns the imagined sense
+               vision    sound    touch     body  proprio
+      vision     0.93     0.55     0.53     0.57     0.66
+       sound     0.52     0.95     0.68     0.57     0.61
+       touch     0.50     0.65     0.91     0.55     0.56
+        body     0.53     0.53     0.54     0.80     0.58
+     proprio     0.57     0.57     0.55     0.57     0.86
+         all     0.90     0.90     0.87     0.78     0.79
